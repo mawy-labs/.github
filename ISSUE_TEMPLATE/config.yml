@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: GitHub Discussions
+    url: https://github.com/orgs/mawy-labs/discussions
+    about: Ask questions, share ideas, and propose research with the community.
+  - name: Contributing guide
+    url: https://github.com/mawy-labs/.github/blob/main/CONTRIBUTING.md
+    about: Contribution tracks, expectations, and how credit works.

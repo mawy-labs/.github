@@ -1,0 +1,57 @@
+name: Bug or evaluation report
+description: Report a bug, crash, or unexpected model or evaluation result.
+title: "[Bug/Eval] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Include only license-safe sample data — no private audio, private transcripts, personal data, or secrets. See the [Research Standards](https://github.com/mawy-labs/.github/blob/main/RESEARCH_STANDARDS.md) and [Data Rights](https://github.com/mawy-labs/.github/blob/main/DATA_RIGHTS.md) policies.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug, crash, or unexpected result.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: What should have happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction and model ID or commit
+      description: Steps to reproduce, repo URL, model/dataset ID, commit or release tag, revision, checkpoint, quantization.
+      placeholder: e.g. mawy-labs/whisper-base-turkmen-v4-ct2 @ main, command used
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python/runtime, inference engine versions, GPU/CPU, quantized or not.
+      placeholder: e.g. Fedora 43, Python 3.12, CTranslate2 4.x, CPU INT8
+    validations:
+      required: true
+  - type: textarea
+    id: sample-eval
+    attributes:
+      label: Sample or evaluation details
+      description: Language/dialect, audio characteristics, scoring setup, expected vs actual output. Use synthetic or license-safe samples only.
+      placeholder: Do not upload private audio or transcripts. For longer data, link to a public license-safe source.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I have included only license-safe sample data — no private audio, transcripts, personal data, or secrets.
+          required: true
+        - label: I searched existing issues and Discussions first.
+          required: true

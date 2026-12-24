@@ -1,0 +1,70 @@
+name: Turkmen language help
+description: Native Turkmen speakers — review prompts, transcripts, pronunciation, dialect, or voice samples. No coding needed.
+title: "[Turkmen language] "
+labels:
+  - turkmen-language
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sag boluň for helping! You don't need to write code or know Git — a few sentences or a comment in Turkmen or English is enough.
+        Please don't share private conversations, personal data, or audio you don't have permission to share.
+  - type: dropdown
+    id: review-type
+    attributes:
+      label: What would you like to help with?
+      options:
+        - Prompt wording / natural phrasing
+        - Transcript correction
+        - Pronunciation
+        - Dialect / regional wording
+        - Voice or audio review
+        - Other (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples or details
+      description: Paste the text, prompt, or public clip link you are commenting on, and tell us what sounds right or wrong.
+      placeholder: e.g. "This sentence sounds more natural as ...", or "This word is pronounced ..."
+    validations:
+      required: true
+  - type: input
+    id: region-dialect
+    attributes:
+      label: Region or dialect (optional)
+      description: If you are comfortable sharing, which region or dialect do you speak?
+      placeholder: e.g. Ahal, Balkan, Daşoguz, Lebap, Mary — or leave blank
+    validations:
+      required: false
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested wording or correction (optional)
+      description: Your proposed Turkmen text, spelling, or pronunciation note.
+    validations:
+      required: false
+  - type: checkboxes
+    id: credit-consent
+    attributes:
+      label: Credit and consent
+      options:
+        - label: I agree that my contribution may be used and quoted in Mawy Labs research, repos, and model/dataset cards.
+          required: true
+        - label: I consent to being credited for this contribution (under my name or handle below, or my GitHub username).
+          required: true
+  - type: input
+    id: credit-name
+    attributes:
+      label: Preferred credit name or handle (optional)
+      placeholder: Leave blank to use your GitHub username
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have not included private audio, transcripts, personal data, or anything I don't have permission to share.
+          required: true

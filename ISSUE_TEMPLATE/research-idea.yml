@@ -1,0 +1,60 @@
+name: Research idea or proposal
+description: Propose a research idea, experiment, evaluation, or open question.
+title: "[Research] "
+labels:
+  - research
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea! Keep it focused, and please don't post private audio, transcripts, or secrets. See the [Research Standards](https://github.com/mawy-labs/.github/blob/main/RESEARCH_STANDARDS.md) and [Data Rights](https://github.com/mawy-labs/.github/blob/main/DATA_RIGHTS.md) policies before submitting.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is the idea, question, or proposal?
+      placeholder: A concise summary of what you want to explore or build.
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: Why is this useful for Turkmen speech/language research or the community?
+      placeholder: The problem it addresses, who benefits, related work or issues.
+    validations:
+      required: true
+  - type: textarea
+    id: data-licensing
+    attributes:
+      label: Data and licensing considerations
+      description: What data would be needed? What licenses or consent apply, and are any sources gated or non-redistributable?
+      placeholder: e.g. source dataset, license, gated/non-commercial terms, consent status
+    validations:
+      required: true
+  - type: textarea
+    id: collaborators
+    attributes:
+      label: Collaborators and skills needed
+      description: What kind of help would move this forward (coding, ML, Turkmen language review, evaluation)?
+      placeholder: e.g. a native-speaker reviewer, someone to run baseline evaluations
+    validations:
+      required: false
+  - type: textarea
+    id: evaluation
+    attributes:
+      label: How would we know it worked?
+      description: Evaluation plan — held-out/sealed data, metrics, baselines, and reproducibility notes.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions to avoid duplicates.
+          required: true
+        - label: I have not included private audio, transcripts, personal data, or secrets.
+          required: true
+        - label: I have read the Research Standards.
+          required: false
