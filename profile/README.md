@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://mawylabs.com">
-    <img src="../assets/github-org-banner.png" alt="Mawy Labs — Open Speech & Language Foundations for Turkmen" width="100%" />
+    <img src="./github-org-banner.png" alt="Mawy Labs — Open Speech & Language Foundations for Turkmen" width="100%" />
   </a>
 </p>
 
