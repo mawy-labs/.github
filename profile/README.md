@@ -11,7 +11,7 @@
 | Artifact | Area | Highlights | Status |
 |---|---|---|---|
 | `omniasr-llm-1b-turkmen` | **ASR** | 1B speech checkpoint fine-tuned on TurkmenSpeech + conversational speech (`38.1%` held-out WER / `47.0%` sealed conv. WER; 4-bit & INT8) | Open Weights |
-| `whisper-base-turkmen-v6` | **ASR** | Low-latency CTranslate2 INT8 production checkpoint for real-time voice turns | Production |
+| `whisper-base-turkmen-v4` | **ASR** | Low-latency CTranslate2 INT8 production checkpoint (`whisper-base-turkmen-v4-ct2`) for real-time voice turns | Production |
 | `turkmen-conversational-speech` | **Dataset** | 28.9h natural spoken Turkmen corpus with Silero VAD segmentation & language verification | Published (Gated) |
 | `turkmen-tts-studio` | **TTS** | 1,560-prompt 48 kHz / 24-bit mono studio recording & acoustic QA pipeline targeting Piper VITS & Matcha-TTS | Active |
 
