@@ -1,28 +1,26 @@
 <p align="center">
-  <a href="https://mawylabs.com">
-    <img src="./github-org-banner.png" alt="Mawy Labs — Open Speech & Language Foundations for Turkmen" width="100%" />
-  </a>
+  <img src="readme-header.png" alt="Mawy Labs — Open speech & language foundations for Turkmen" width="100%">
 </p>
 
-**Mawy Labs** is an independent AI research lab building open Turkmen speech recognition, expressive neural TTS, conversational speech datasets, and compact quantized models engineered for modest hardware.
+**Mawy Labs** is an independent AI research lab building open speech recognition (ASR), expressive text-to-speech (TTS), and compact local models for the Turkmen language.
 
-### Research Pillars
+> **Website:** [mawylabs.com](https://mawylabs.com) &nbsp;·&nbsp; **Hugging Face:** [@mawy-labs](https://huggingface.co/mawy-labs) &nbsp;·&nbsp; **Flagship Product:** [Sesim](https://sesim.online)
 
-| Area | Focus | Targets |
-| --- | --- | --- |
-| **01 / Turkmen ASR** | Conversational speech recognition evaluated strictly on sealed held-out benchmarks | `omniASR-LLM-1B`, `Whisper` (CTranslate2 INT8) |
-| **02 / Expressive TTS** | Single-speaker 48 kHz studio speech corpus & lightweight neural synthesis | `Piper VITS`, `Matcha-TTS` |
-| **03 / Local Inference** | Quantized INT8 / 4-bit runtimes tuned for 4 GB consumer GPUs and mobile | Edge & low-bandwidth deployment |
+### Research & Open Weights
 
-### Flagship Product
+| Artifact | Area | Highlights | Status |
+|---|---|---|---|
+| `omniasr-llm-1b-turkmen` | **ASR** | 1B speech checkpoint fine-tuned on TurkmenSpeech + conversational speech (`38.1%` held-out WER / `47.0%` sealed conv. WER; 4-bit & INT8) | Open Weights |
+| `whisper-base-turkmen-v6` | **ASR** | Low-latency CTranslate2 INT8 production checkpoint for real-time voice turns | Production |
+| `turkmen-conversational-speech` | **Dataset** | 28.9h natural spoken Turkmen corpus with Silero VAD segmentation & language verification | Published (Gated) |
+| `turkmen-tts-studio` | **TTS** | 1,560-prompt 48 kHz / 24-bit mono studio recording & acoustic QA pipeline targeting Piper VITS & Matcha-TTS | Active |
 
-- **[Sesim](https://sesim.online)** — Turkmen-first voice assistant powered directly by Mawy Labs speech research (Android & Web).
+### Flagship Product — Sesim
 
----
+Built directly on Mawy Labs speech research, **[Sesim](https://sesim.online)** is a Turkmen-first voice AI assistant for Android and the web designed for natural low-latency conversation on constrained links.
 
-<sub>
-  <a href="https://mawylabs.com">mawylabs.com</a> &nbsp;·&nbsp;
-  <a href="https://huggingface.co/mawy-labs">Hugging Face</a> &nbsp;·&nbsp;
-  <a href="https://sesim.online">Sesim</a> &nbsp;·&nbsp;
-  <a href="mailto:hello@mawylabs.com">hello@mawylabs.com</a>
-</sub>
+### Engineering Principles
+
+1. **Sealed benchmarks only** — evaluated on held-out conversational Turkmen audio, never cherry-picked studio demos.
+2. **Hardware resourcefulness** — quantized INT8 / 4-bit runtimes engineered for consumer laptops, phones, and 4 GB GPUs.
+3. **Radical simplification** — clean data, inspectable weights, and reproducible pipelines.
