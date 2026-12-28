@@ -10,9 +10,10 @@
 
 | Artifact | Area | Highlights | Status |
 |---|---|---|---|
+| [`gigaam-v2-turkmen`](https://huggingface.co/mawy-labs/gigaam-v2-turkmen) | **ASR** | GigaAM Multilingual v2 (776M RNN-T) fine-tuned on 29.6h Turkmen speech (`33.65%` weighted WER; `41.79%` sealed conv., `27.67%` YT, `10.23%` CV; FP16 fits 4 GB GPU) | Production |
 | [`omniasr-llm-1b-turkmen`](https://huggingface.co/mawy-labs/omniasr-llm-1b-turkmen) | **ASR** | 1B speech checkpoint fine-tuned on TurkmenSpeech + conversational speech (`38.1%` held-out WER / `47.0%` sealed conv. WER; 4-bit & INT8) | Open Weights |
-| [`whisper-base-turkmen-v4`](https://huggingface.co/mawy-labs/whisper-base-turkmen-v4) / [`CT2`](https://huggingface.co/mawy-labs/whisper-base-turkmen-v4-ct2) | **ASR** | Low-latency CTranslate2 INT8 production checkpoint for real-time voice turns | Production |
-| [`whisper-small-turkmen`](https://huggingface.co/mawy-labs/whisper-small-turkmen) / [`CT2`](https://huggingface.co/mawy-labs/whisper-small-turkmen-ct2) | **ASR** | Whisper Small (244M) fine-tuned for Turkmen; our most accurate Turkmen ASR model so far, with INT8 CT2 (~245 MB) | Open Weights |
+| [`whisper-base-turkmen-v4`](https://huggingface.co/mawy-labs/whisper-base-turkmen-v4) / [`CT2`](https://huggingface.co/mawy-labs/whisper-base-turkmen-v4-ct2) | **ASR** | Low-latency CTranslate2 INT8 checkpoint for real-time voice turns | Open Weights |
+| [`whisper-small-turkmen`](https://huggingface.co/mawy-labs/whisper-small-turkmen) / [`CT2`](https://huggingface.co/mawy-labs/whisper-small-turkmen-ct2) | **ASR** | Whisper Small (244M) fine-tuned for Turkmen; our most accurate Whisper Turkmen release, with INT8 CT2 (~245 MB) | Open Weights |
 | [`best-turkmen-tts-model`](https://huggingface.co/mawy-labs/best-turkmen-tts-model) / [`demo`](https://huggingface.co/spaces/mawy-labs/best-turkmen-tts-demo) | **TTS** | 48 kHz Turkmen TTS derived from Silero V5 Turkic, tuned for natural conversational pacing | Open Weights |
 | [`smart-turn-v3.2-turkmen`](https://huggingface.co/mawy-labs/smart-turn-v3.2-turkmen) | **Turn Detection** | 8M-param end-of-turn model for native-audio endpointing; INT8 ONNX 8.3 MB (`71.2%` held-out accuracy) | Open Weights |
 | [`turkmen-conversational-speech`](https://huggingface.co/datasets/mawy-labs/turkmen-conversational-speech) | **Dataset** | 28.9h natural spoken Turkmen corpus with Silero VAD segmentation & language verification | Published (Gated) |
